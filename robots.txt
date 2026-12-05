@@ -2,7 +2,13 @@ User-agent: *
 Allow: /
 Disallow: /ie-tree-quotes/thank-you.html
 Disallow: /ie-junk-quotes/thank-you.html
+Disallow: /ie-roofing-quotes/thank-you.html
+Disallow: /ie-hvac-quotes/thank-you.html
+Disallow: /ie-house-cleaning-quotes/thank-you.html
 Disallow: /ie-site-previews/
 
 Sitemap: https://bryanbyfield0-creator.github.io/ie-tree-quotes/sitemap.xml
 Sitemap: https://bryanbyfield0-creator.github.io/ie-junk-quotes/sitemap.xml
+Sitemap: https://bryanbyfield0-creator.github.io/ie-roofing-quotes/sitemap.xml
+Sitemap: https://bryanbyfield0-creator.github.io/ie-hvac-quotes/sitemap.xml
+Sitemap: https://bryanbyfield0-creator.github.io/ie-house-cleaning-quotes/sitemap.xml
