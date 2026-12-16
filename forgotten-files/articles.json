@@ -1,0 +1,71 @@
+[
+  {
+    "slug": "who-was-william-shakespeare",
+    "subject": "William Shakespeare",
+    "title": "The Man Who Invented Modern Storytelling",
+    "paragraphs": [
+      "He wrote plays that still make us laugh and cry after 400 years. Born in 1564, he was the third of eight children. His father was a glove-maker and local alderman. He married Anne Hathaway at 18, she was 26. They had three children: Susanna, Hamnet and Judith. Hamnet died at 11 in 1596. The years between 1585 and 1592 are called the 'lost years'. No documents tell us what he did during these years. Some say he fled Stratford for London. Others claim he was a schoolmaster or actor.",
+      "By 1592, he was known in London theatre circles. Robert Greene called him an 'upstart crow'. Greene said Shakespeare was a 'Johannes factotum'. This meant a second-rate tinkerer with others' work. But by 1594, he was writing plays for his own company. The company performed at The Theatre and later the Globe. In 1599, they built their own theatre in Southwark. Shakespeare owned shares in the company and became rich. He bought New Place, the second-largest house in Stratford. In 1605, he invested in parish tithes.",
+      "He wrote plays for both the Globe and Blackfriars. His early plays were histories and comedies. Richard III and Henry VI were among his first works. They were based on Raphael Holinshed's Chronicles. His comedies became more romantic in the 1590s. A Midsummer Night's Dream and Twelfth Night followed. His tragedies began with Romeo and Juliet. Julius Caesar introduced new political drama. Hamlet, Othello, King Lear and Macbeth came next. These are considered among the finest in English literature. In his final years, he wrote romances and collaborations.",
+      "The Winter's Tale and The Tempest were among them. He also worked with John Fletcher on Henry VIII. In 1623, his fellow actors published the First Folio. It contained 36 of his plays for the first time. Some plays had been printed in quarto editions before. But these were often inaccurate or altered versions. The First Folio corrected many errors. Ben Jonson praised Shakespeare as 'not of an age, but for all time'. He published narrative poems during plague years. Venus and Adonis was dedicated to Southampton.",
+      "The Rape of Lucrece explored sexual themes. He also wrote 154 sonnets. The sonnets were published in 1609 with A Lover's Complaint. A few other poems are attributed to him. He retired to Stratford around 1613. The Globe Theatre burned down in 1613. It was during a performance of Henry VIII. Shakespeare died on April 23, 1616. He was buried in Stratford's Holy Trinity Church. His will left his wife his second-best bed. Some scholars see this as an insult or a joke. He left everything else to his daughter Susanna. Shakespeare's legacy lives on in every modern play. His words still shape how we tell stories today."
+    ],
+    "background": [
+      "Shakespeare was born and raised in Stratford-upon-Avon, Warwickshire. Few records of Shakespeare's private life survive; this has stimulated considerable speculation about such matters as his physical appearance, his sexuality, his religious beliefs and even certain fringe theories as to whether the works attributed to him were written by others.",
+      "William Shakespeare was the son of John Shakespeare, an alderman and a successful glover (glove-maker) originally from Snitterfield in Warwickshire, and Mary Arden, the daughter of an affluent landowning family that was influential in the Recusant Catholic community. He was born in Stratford-upon-Avon, where he was baptised on 26 April 1564. His date of birth is unknown but is traditionally observed on 23 April, Saint George's Day. This date, which can be traced to William Oldys and George Steevens, has proved appealing to biographers because Shakespeare died on the same date in 1616.",
+      "Although no attendance records for the period survive, most biographers agree that Shakespeare was probably educated at the King's New School in Stratford, a free school chartered in 1553, based about a quarter-mile (400 m) from his home in Stratford's guildhall. Grammar schools varied in quality during the Elizabethan era, but grammar school curricula were largely similar: the basic Latin text was standardised by royal decree, and the school would have provided an intensive education in grammar based upon Latin classical authors."
+    ],
+    "images": [
+      {
+        "src": "img/who-was-william-shakespeare-1.jpg",
+        "w": 1280,
+        "h": 828,
+        "label": "Shakespeare's Birthplace interior",
+        "author": "Edmund F. Arras",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Shakespeare%27s_Birthplace_interior_-_DPLA_-_c9ef3f93583c67e5a85405ebfbc7f841.jpg",
+        "sentence": 1
+      },
+      {
+        "src": "img/who-was-william-shakespeare-2.jpg",
+        "w": 1280,
+        "h": 743,
+        "label": "Shakespeare's Birthplace",
+        "author": "Edmund F. Arras",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Shakespeare%27s_Birthplace_-_DPLA_-_c27c6cb8be8871fc6e6ea407c6792f25.jpg",
+        "sentence": 8
+      },
+      {
+        "src": "img/who-was-william-shakespeare-3.jpg",
+        "w": 1280,
+        "h": 877,
+        "label": "Romeo and Juliet, Act I - Prologue",
+        "author": "John Gilbert",
+        "license": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/File:Romeo_and_Juliet,_Act_I_-_Prologue_(97709356).jpg",
+        "sentence": 26
+      },
+      {
+        "src": "img/who-was-william-shakespeare-4.jpg",
+        "w": 1280,
+        "h": 938,
+        "label": "Queen Catherine, Cardinal Wolsey and Cardinal Campeius (Shakespeare, King Henry VIII, Act 3, Scene 1)",
+        "author": "Robert Thew / After William Peters / John & Josiah Boydell",
+        "license": "CC0",
+        "url": "https://commons.wikimedia.org/wiki/File:Queen_Catherine,_Cardinal_Wolsey_and_Cardinal_Campeius_(Shakespeare,_King_Henry_VIII,_Act_3,_Scene_1)_MET_DP859569.jpg",
+        "sentence": 47
+      }
+    ],
+    "thumb": "img/who-was-william-shakespeare-thumb.jpg",
+    "long_id": null,
+    "short_id": null,
+    "wiki_url": "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "meta_description": "Who was William Shakespeare? He wrote plays that still make us laugh and cry after 400 years. Born in 1564, he was the third of eight children. His father...",
+    "date": "2026-12-15",
+    "modified": "2026-12-15",
+    "read_min": 3,
+    "words": 683,
+    "case_no": "No. 001"
+  }
+]
